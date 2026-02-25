@@ -2,6 +2,10 @@
 
 A fully responsive GitHub profile page clone built with React and Chakra UI, featuring GitHub API integration for user profile data and contribution visualization.
 
+## 🌐 Live Demo
+
+**[View Live Demo](https://github-ui-clone-uptimeai.netlify.app/)** 🚀
+
 ### ✅ Implemented Below Requirements:
 
 1. **Responsive UI Design** - Fully responsive layout that works on all screen sizes
